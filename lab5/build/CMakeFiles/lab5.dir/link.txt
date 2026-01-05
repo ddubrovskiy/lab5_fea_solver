@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/lab5.dir/link.d CMakeFiles/lab5.dir/src/main.cpp.o -o lab5
